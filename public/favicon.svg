@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect x="60" y="80" width="100" height="120" rx="8" fill="#D4A574"/>
+  <rect x="65" y="85" width="90" height="110" rx="6" fill="#F5B041"/>
+  <ellipse cx="110" cy="85" rx="45" ry="12" fill="#F9D89C"/>
+  <rect x="160" y="110" width="20" height="50" rx="4" fill="#D4A574"/>
+  <path d="M160 135 Q185 135 185 150 Q185 165 160 165" fill="none" stroke="#D4A574" stroke-width="8"/>
+  <rect x="75" y="100" width="70" height="4" fill="#F9D89C" opacity="0.5"/>
+  <rect x="75" y="110" width="70" height="4" fill="#F9D89C" opacity="0.5"/>
+  <rect x="120" y="40" width="96" height="96" rx="8" fill="#FFFFFF"/>
+  <rect x="120" y="40" width="96" height="24" rx="8" fill="#E67E22"/>
+  <rect x="128" y="48" width="16" height="8" rx="2" fill="#FFFFFF"/>
+  <rect x="152" y="48" width="16" height="8" rx="2" fill="#FFFFFF"/>
+  <rect x="176" y="48" width="16" height="8" rx="2" fill="#FFFFFF"/>
+  <rect x="200" y="48" width="8" height="8" rx="2" fill="#FFFFFF"/>
+  <text x="168" y="100" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#E67E22" text-anchor="middle">15</text>
+</svg>
